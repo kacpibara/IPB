@@ -1,0 +1,5 @@
+0.65
+- opłacenie naprawy mogłoby być jako bazowy biznesowy przypadek użycia podłączony wprost do Klienta
+- na diagramie analitycznym elementy Business Entity powinny być obiektami / przedmiotami (ich nazwy nie powinny sugerować czynności)
+- na diagramie analitycznym Klient nie powinien się pojawić jako Business Worker
+- gwarancja na naprawę powinna być zasobem na diagramie analitycznym

@@ -1,0 +1,5 @@
+0.7/1
+- każdy proces z osobna powinien biec od zdarzenia startowego do końcowego (dla zakończenia odnogi procesu i przejścia do innego potrzebne są zdarzenia końcowe)
+- zabrakło Boundary Event typu Error (dla odrzucenia/odmowy płatności kartą)
+- bramka sterowana zdarzeniami (Event-based) wymaga aby były podłączone do niej zdarzenia zamiast tasków
+- nie wszystkie przepływy warunkowe mają dospisane warunki

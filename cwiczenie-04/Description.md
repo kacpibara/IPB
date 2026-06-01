@@ -1,0 +1,5 @@
+Dla poniższych wymagań rozrysuj diagram BPMN.
+
+# Dopłaty unijne
+
+Proces rozpatrywania wniosku o dopłaty unijne do hodowli chomików tadżyckich rozpoczyna się od złożenia wniosku przez interesanta. Złożony wniosek jest archiwizowany do czasu zakończenia przyjmowania wniosków. Następnie sprawdzana jest poprawność formalna wniosku - kolejno odbywa się sprawdzenie tekstu głównego, sprawdzenie załączników i sprawdzenie uprawnień składającego hodowcy. Jeśli choć jeden z tych trzech elementów budzi zastrzeżenia, wniosek zostaje odrzucony i składający zostaje poinformowany. W wypadku, gdy wszystkie elementy wniosku są poprawne formalnie, wniosek trafia do równoległego opiniowania przez trzech ekspertów.  Wnioski, które uzyskają trzy pozytywne opinie uzyskują dopłatę, wnioski, które uzyskały zero lub jedną pozytywną opinię nie uzyskują dopłaty. Spośród wniosków z dwoma pozytywnymi opiniami losowane są te, które uzyskają dopłatę (niewylosowane oczywiście dopłaty nie uzyskują). W każdym wypadku składający zostaje poinformowany. Po poinformowaniu składającego proces kończy się.
